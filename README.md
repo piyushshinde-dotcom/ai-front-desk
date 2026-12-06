@@ -212,18 +212,17 @@ second reel.
 | Name | Role | GitHub | Contribution |
 | --- | --- | --- | --- |
 | Piyush | Video Production and Reels | — | Directed and shot the promotional reels, handling cinematography, scene planning and post-production editing to communicate the product's value proposition in a short, engaging format. |
-| Shrey | Backend Development | [@shreyXugsot](https://github.com/shreyXugsot) | Architected and implemented the backend logic, including the rules-based assistant, availability and slot management, customer memory profiles and the data layer behind the operator dashboard. |
-| Pradhnesh | Frontend Development | [@leemaxyum](https://github.com/leemaxyum) | Designed and developed the user interface, including the customer chat experience and the operator screen, with focus on usability, responsiveness and clear presentation of enquiries and follow-ups. |
-| Ananya | Content and Social Media | [@Anannya2601](https://github.com/Anannya2601) | Created the written content and managed social media communication, shaping the project's messaging, captions and online presence to reach the target audience. |
-| Prachi | Strategy, Pitch and Documentation | [@Arisuushatap](https://github.com/Arisuushatap) | Prepared the Next Bet one-pager, authored the pitch and reel scripts, wrote the LinkedIn post and planned the operator interviews for customer discovery. |
+| Shrey | Backend Development | <img src="https://github.com/shreyXugsot.png?size=64" width="40" height="40" alt="shreyXugsot" /> [@shreyXugsot](https://github.com/shreyXugsot) | Architected and implemented the backend logic, including the rules-based assistant, availability and slot management, customer memory profiles and the data layer behind the operator dashboard. |
+| Pradhnesh | Frontend Development | <img src="https://github.com/leemaxyum.png?size=64" width="40" height="40" alt="leemaxyum" /> [@leemaxyum](https://github.com/leemaxyum) | Designed and developed the user interface, including the customer chat experience and the operator screen, with focus on usability, responsiveness and clear presentation of enquiries and follow-ups. |
+| Ananya | Content and Social Media | <img src="https://github.com/Anannya2601.png?size=64" width="40" height="40" alt="Anannya2601" /> [@Anannya2601](https://github.com/Anannya2601) | Created the written content and managed social media communication, shaping the project's messaging, captions and online presence to reach the target audience. |
+| Prachi | Strategy, Pitch and Documentation | <img src="https://github.com/Arisuushatap.png?size=64" width="40" height="40" alt="Arisuushatap" /> [@Arisuushatap](https://github.com/Arisuushatap) | Prepared the Next Bet one-pager, authored the pitch and reel scripts, wrote the LinkedIn post and planned the operator interviews for customer discovery. |
 
 ### GitHub contributors
 
-Everyone who has raised a pull request on this repository, and what it shipped.
+Everyone who has raised a pull request on this repository, with their profile, PRs and what shipped.
 
-| GitHub | Pull requests | What it added |
-| --- | --- | --- |
-| [@leemaxyum](https://github.com/leemaxyum) | [#1](https://github.com/shreyXugsot/ai-front-desk/pull/1) — merged, [#2](https://github.com/shreyXugsot/ai-front-desk/pull/2) — closed, [#5](https://github.com/shreyXugsot/ai-front-desk/pull/5) — merged | The OkGhumo vendor front desk UI and hosted demo, the vendor dashboard views, and then the two interfaces — customer page and vendor workspace. |
-| [@Arisuushatap](https://github.com/Arisuushatap) | [#4](https://github.com/shreyXugsot/ai-front-desk/pull/4) — merged | The one-page B2B scope, build order and pilot scorecard (`PRODUCT-SPEC.md`). |
-| [@Anannya2601](https://github.com/Anannya2601) | [#3](https://github.com/shreyXugsot/ai-front-desk/pull/3) — merged | A housekeeping commit on the repository. |
-
+| Profile | GitHub | Pull requests | What it added |
+| --- | --- | --- | --- |
+| <img src="https://github.com/leemaxyum.png?size=64" width="48" height="48" alt="leemaxyum" /> | [@leemaxyum](https://github.com/leemaxyum) | [#1](https://github.com/shreyXugsot/ai-front-desk/pull/1) — merged, [#2](https://github.com/shreyXugsot/ai-front-desk/pull/2) — closed, [#5](https://github.com/shreyXugsot/ai-front-desk/pull/5) — merged | The OkGhumo vendor front desk UI and hosted demo, the vendor dashboard views, and then the two interfaces — customer page and vendor workspace. |
+| <img src="https://github.com/Arisuushatap.png?size=64" width="48" height="48" alt="Arisuushatap" /> | [@Arisuushatap](https://github.com/Arisuushatap) | [#4](https://github.com/shreyXugsot/ai-front-desk/pull/4) — merged | The one-page B2B scope, build order and pilot scorecard (`PRODUCT-SPEC.md`). |
+| <img src="https://github.com/Anannya2601.png?size=64" width="48" height="48" alt="Anannya2601" /> | [@Anannya2601](https://github.com/Anannya2601) | [#3](https://github.com/shreyXugsot/ai-front-desk/pull/3) — merged | A housekeeping commit on the repository. |
